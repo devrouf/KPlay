@@ -20,17 +20,17 @@ struct ProfileView: View {
           .font(.title)
       }
       Spacer()
-      .frame(height: 16)
+        .frame(height: 16)
       ProfileItemView(title: "Email", subtitle: "roufroufrouf@gmail.com")
       Spacer()
-      .frame(height: 10)
+        .frame(height: 10)
       ProfileItemView(title: "No Telp", subtitle: "0857 9022 3388")
       Spacer()
-      .frame(height: 24)
+        .frame(height: 24)
       VStack {
         Text("History")
-        .foregroundColor(Color.gray)
-        .font(.headline)
+          .foregroundColor(Color.gray)
+          .font(.headline)
         List {
           ProfileHistoryView(title: "Submission 1", date: "20-10-2020")
         }
@@ -42,7 +42,7 @@ struct ProfileView: View {
 struct ProfileItemView: View {
   var title: String
   var subtitle: String
-
+  
   var body: some View {
     HStack {
       VStack(alignment: .leading){
@@ -60,7 +60,7 @@ struct ProfileItemView: View {
 struct ProfileHistoryView: View {
   var title: String
   var date: String
-
+  
   var body: some View {
     HStack {
       Text(title)

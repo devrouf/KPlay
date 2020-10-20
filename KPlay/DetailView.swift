@@ -10,29 +10,164 @@ import SwiftUI
 import SDWebImageSwiftUI
 
 struct DetailView: View {
-  var data: launch
+  @ObservedObject var fetcher = APIClient()
+  var game: Game
+  @State var isExpanded = false
+  
+  var line: some View {
+    VStack { Divider() }.padding(.horizontal)
+  }
   
   var body: some View {
     VStack {
-      Text(data.mission_name)
-      WebImage(url: URL(string: "https://nokiatech.github.io/heif/content/images/ski_jump_1440x960.heic"))
-      .onSuccess { image, data, cacheType in
+      if fetcher.game != nil {
+        ScrollView {
+          VStack {
+            WebImage(url: URL(string: self.fetcher.game!.backgroundImage))
+              .onSuccess { image, data, cacheType in
+            }
+            .resizable()
+            .placeholder(Image(systemName: "photo"))
+            .placeholder {
+              ActivityIndicator(.constant(true), style: .large)
+            }
+            .indicator(.activity)
+            .transition(.fade(duration: 0.5))
+            .scaledToFit()
+            
+            VStack(alignment: .leading) {
+              Text("About")
+                .font(.headline)
+                .foregroundColor(.secondary)
+              Text(fetcher.game!.descriptionRaw)
+                .lineLimit(isExpanded ? nil : 3)
+                .overlay(
+                  GeometryReader { proxy in
+                    Button(action: {
+                      self.isExpanded.toggle()
+                    }) {
+                      Text(self.isExpanded ? "Less" : "More")
+                        .font(.caption).bold()
+                        .padding(.leading, 8.0)
+                        .padding(.top, 4.0)
+                        .background(Color.white)
+                    }
+                    .frame(width: proxy.size.width, height: proxy.size.height, alignment: .bottomTrailing)
+                  }
+              )
+            }
+            .padding(.horizontal)
+            
+            line
+            
+            HStack(alignment: .bottom) {
+              VStack(alignment: .center) {
+                Text("\(fetcher.game!.ratings.sorted{ $0.percent > $1.percent }.first!.title.rawValue)")
+                  .font(.system(size: 20))
+                Text("\(fetcher.game!.ratings.sorted{ $0.percent > $1.percent }.first!.count) ratings")
+                  .font(.headline)
+                  .foregroundColor(.secondary)
+              }
+              .frame(minWidth: 0, maxWidth: .infinity, alignment: .center)
+              VStack(alignment: .center) {
+                Text(String(fetcher.game!.rating))
+                  .font(.largeTitle)
+                Text("Rating")
+                  .font(.headline)
+                  .foregroundColor(.secondary)
+              }
+              .frame(minWidth: 0, maxWidth: .infinity, alignment: .center)
+              VStack(alignment: .center) {
+                Text("#\(fetcher.game!.ratingTop)")
+                  .font(.largeTitle)
+                Text("Rating Top")
+                  .font(.headline)
+                  .foregroundColor(.secondary)
+              }
+              .frame(minWidth: 0, maxWidth: .infinity, alignment: .center)
+            }
+            .padding(.horizontal)
+            
+            line
+            
+            HStack(alignment: .top) {
+              VStack(alignment: .leading) {
+                Text("Platforms")
+                  .font(.headline)
+                  .foregroundColor(.secondary)
+                Text(fetcher.game!.platforms.map{ $0.platform.name }.joined(separator: ", "))
+              }
+              .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
+              VStack(alignment: .leading) {
+                Text("Genres")
+                  .font(.headline)
+                  .foregroundColor(.secondary)
+                Text(fetcher.game!.genres.map{ $0.name }.joined(separator: ", "))
+              }
+              .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
+            }
+            .padding(.horizontal)
+            
+            HStack(alignment: .top) {
+              VStack(alignment: .leading) {
+                Text("Release date")
+                  .font(.headline)
+                  .foregroundColor(.secondary)
+                Text(fetcher.game!.released.toDate()!.toString())
+              }
+              .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
+              VStack(alignment: .leading) {
+                Text("Developers")
+                  .font(.headline)
+                  .foregroundColor(.secondary)
+                Text(fetcher.game!.developers.map{ $0.name }.joined(separator: ", "))
+              }
+              .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
+            }
+            .padding()
+            
+            HStack(alignment: .top) {
+              VStack(alignment: .leading) {
+                Text("Publisher")
+                  .font(.headline)
+                  .foregroundColor(.secondary)
+                Text(fetcher.game!.publishers.map{ $0.name }.joined(separator: ", "))
+              }
+              .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
+              VStack(alignment: .leading) {
+                Text("Developers")
+                  .font(.headline)
+                  .foregroundColor(.secondary)
+                Text(fetcher.game!.esrbRating.name)
+              }
+              .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
+            }
+            .padding(.horizontal)
+            
+            VStack(alignment: .leading) {
+              Text("Tags")
+                .font(.headline)
+                .foregroundColor(.secondary)
+              Text(fetcher.game!.tags.map{ $0.name }.joined(separator: ", "))
+            }
+            .padding()
+            
+            VStack(alignment: .leading) {
+              Text("Website")
+                .font(.headline)
+                .foregroundColor(.secondary)
+              Text(fetcher.game!.website)
+            }
+            .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
+            .padding(.horizontal)
+            .padding(EdgeInsets(top: 0, leading: 0, bottom: 32, trailing: 0))
+          }
+        }
       }
-      .resizable()
-      .placeholder(Image(systemName: "photo"))
-      .placeholder {
-          Rectangle().foregroundColor(.gray)
-      }
-      .indicator(.activity)
-      .transition(.fade(duration: 0.5))
-      .scaledToFit()
-      .frame(width: 300, height: 300, alignment: .center)
     }
+    .onAppear {
+      self.fetcher.load(id: self.game.id)
+    }
+    .navigationBarTitle(self.game.name)
   }
 }
-
-//struct DetailView_Previews: PreviewProvider {
-//  static var previews: some View {
-//    //DetailView()
-//  }
-//}

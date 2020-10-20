@@ -13,11 +13,12 @@
 		20685E3E253DDBB600D57E76 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20685E3D253DDBB600D57E76 /* Assets.xcassets */; };
 		20685E41253DDBB600D57E76 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20685E40253DDBB600D57E76 /* Preview Assets.xcassets */; };
 		20685E44253DDBB600D57E76 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 20685E42253DDBB600D57E76 /* LaunchScreen.storyboard */; };
-		20685E4C253DDD7A00D57E76 /* LaunchDataFetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E4B253DDD7A00D57E76 /* LaunchDataFetcher.swift */; };
-		20685E4E253DDDB600D57E76 /* Launch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E4D253DDDB600D57E76 /* Launch.swift */; };
+		20685E4C253DDD7A00D57E76 /* ListGameClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E4B253DDD7A00D57E76 /* ListGameClient.swift */; };
 		20685E50253DEB9700D57E76 /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E4F253DEB9700D57E76 /* DetailView.swift */; };
 		20685E52253DED4E00D57E76 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E51253DED4E00D57E76 /* ProfileView.swift */; };
 		20685E54253DEFCE00D57E76 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E53253DEFCE00D57E76 /* HomeView.swift */; };
+		207D9F8C253E989F0011F77D /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207D9F8B253E989F0011F77D /* APIClient.swift */; };
+		207D9F8E253E9BED0011F77D /* GameResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207D9F8D253E9BED0011F77D /* GameResponse.swift */; };
 		209A4268253E7C67004C75EB /* ListGameResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 209A4267253E7C67004C75EB /* ListGameResponse.swift */; };
 		20A1B4EB253DF8CE00E1FD44 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20A1B4EA253DF8CE00E1FD44 /* LoadingView.swift */; };
 		D059F0993B3DE5719DB51144 /* Pods_KPlay.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 124E14CA925DDB5037055BFD /* Pods_KPlay.framework */; };
@@ -34,11 +35,12 @@
 		20685E40253DDBB600D57E76 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		20685E43253DDBB600D57E76 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		20685E45253DDBB600D57E76 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		20685E4B253DDD7A00D57E76 /* LaunchDataFetcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchDataFetcher.swift; sourceTree = "<group>"; };
-		20685E4D253DDDB600D57E76 /* Launch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Launch.swift; sourceTree = "<group>"; };
+		20685E4B253DDD7A00D57E76 /* ListGameClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListGameClient.swift; sourceTree = "<group>"; };
 		20685E4F253DEB9700D57E76 /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
 		20685E51253DED4E00D57E76 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
 		20685E53253DEFCE00D57E76 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		207D9F8B253E989F0011F77D /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		207D9F8D253E9BED0011F77D /* GameResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameResponse.swift; sourceTree = "<group>"; };
 		209A4267253E7C67004C75EB /* ListGameResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListGameResponse.swift; sourceTree = "<group>"; };
 		20A1B4EA253DF8CE00E1FD44 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
 		CEDE6EE8D465DC9777C04819 /* Pods-KPlay.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-KPlay.debug.xcconfig"; path = "Target Support Files/Pods-KPlay/Pods-KPlay.debug.xcconfig"; sourceTree = "<group>"; };
@@ -84,13 +86,14 @@
 				20685E42253DDBB600D57E76 /* LaunchScreen.storyboard */,
 				20685E45253DDBB600D57E76 /* Info.plist */,
 				20685E3F253DDBB600D57E76 /* Preview Content */,
-				20685E4B253DDD7A00D57E76 /* LaunchDataFetcher.swift */,
-				20685E4D253DDDB600D57E76 /* Launch.swift */,
+				20685E4B253DDD7A00D57E76 /* ListGameClient.swift */,
 				20685E4F253DEB9700D57E76 /* DetailView.swift */,
 				20685E51253DED4E00D57E76 /* ProfileView.swift */,
 				20685E53253DEFCE00D57E76 /* HomeView.swift */,
 				20A1B4EA253DF8CE00E1FD44 /* LoadingView.swift */,
 				209A4267253E7C67004C75EB /* ListGameResponse.swift */,
+				207D9F8B253E989F0011F77D /* APIClient.swift */,
+				207D9F8D253E9BED0011F77D /* GameResponse.swift */,
 			);
 			path = KPlay;
 			sourceTree = "<group>";
@@ -235,14 +238,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				20685E4C253DDD7A00D57E76 /* LaunchDataFetcher.swift in Sources */,
+				20685E4C253DDD7A00D57E76 /* ListGameClient.swift in Sources */,
 				20685E50253DEB9700D57E76 /* DetailView.swift in Sources */,
 				20685E38253DDBB400D57E76 /* AppDelegate.swift in Sources */,
+				207D9F8C253E989F0011F77D /* APIClient.swift in Sources */,
 				20A1B4EB253DF8CE00E1FD44 /* LoadingView.swift in Sources */,
 				20685E3A253DDBB400D57E76 /* SceneDelegate.swift in Sources */,
-				20685E4E253DDDB600D57E76 /* Launch.swift in Sources */,
 				20685E54253DEFCE00D57E76 /* HomeView.swift in Sources */,
 				20685E52253DED4E00D57E76 /* ProfileView.swift in Sources */,
+				207D9F8E253E9BED0011F77D /* GameResponse.swift in Sources */,
 				209A4268253E7C67004C75EB /* ListGameResponse.swift in Sources */,
 				20685E3C253DDBB400D57E76 /* ContentView.swift in Sources */,
 			);

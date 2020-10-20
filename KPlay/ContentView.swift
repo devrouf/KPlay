@@ -9,7 +9,7 @@
 import SwiftUI
 
 struct ContentView: View {
-  @ObservedObject var fetcher = LaunchDataFetcher()
+  @ObservedObject var fetcher = ListGameClient()
   @State var presentingModal = false
   
   var body: some View {
@@ -22,17 +22,14 @@ struct ContentView: View {
         }
       }
       .navigationBarTitle("KPlay")
-//      .navigationBarItems(trailing: Button("Profile") { self.presentingModal = true
-//      }
       .navigationBarItems(trailing: Button(action: {
         self.presentingModal = true
       }) {
-//        Image(systemName: "person.crop.circle")
         Image("omroup")
-        .renderingMode(Image.TemplateRenderingMode?.init(Image.TemplateRenderingMode.original))
-        .resizable()
-        .frame(width: 32.0, height: 32.0)
-        .clipShape(Circle())
+          .renderingMode(Image.TemplateRenderingMode?.init(Image.TemplateRenderingMode.original))
+          .resizable()
+          .frame(width: 32.0, height: 32.0)
+          .clipShape(Circle())
       }
       .sheet(isPresented: $presentingModal) {
         NavigationView {
@@ -46,18 +43,6 @@ struct ContentView: View {
           })
         }
       })
-      //      .navigationBarItems(trailing: Button("Profile") {
-      //        self.isLoading = !self.isLoading
-      //        if self.isLoading {
-      //          self.shouldAnimate = false
-      //        }
-      //      })
     }
   }
 }
-
-//struct ContentView_Previews: PreviewProvider {
-//  static var previews: some View {
-//    ContentView()
-//  }
-//}
