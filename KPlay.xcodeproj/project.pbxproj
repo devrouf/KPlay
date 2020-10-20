@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 50;
+	objectVersion = 51;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -13,9 +13,19 @@
 		20685E3E253DDBB600D57E76 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20685E3D253DDBB600D57E76 /* Assets.xcassets */; };
 		20685E41253DDBB600D57E76 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20685E40253DDBB600D57E76 /* Preview Assets.xcassets */; };
 		20685E44253DDBB600D57E76 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 20685E42253DDBB600D57E76 /* LaunchScreen.storyboard */; };
+		20685E4C253DDD7A00D57E76 /* LaunchDataFetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E4B253DDD7A00D57E76 /* LaunchDataFetcher.swift */; };
+		20685E4E253DDDB600D57E76 /* Launch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E4D253DDDB600D57E76 /* Launch.swift */; };
+		20685E50253DEB9700D57E76 /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E4F253DEB9700D57E76 /* DetailView.swift */; };
+		20685E52253DED4E00D57E76 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E51253DED4E00D57E76 /* ProfileView.swift */; };
+		20685E54253DEFCE00D57E76 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E53253DEFCE00D57E76 /* HomeView.swift */; };
+		209A4268253E7C67004C75EB /* ListGameResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 209A4267253E7C67004C75EB /* ListGameResponse.swift */; };
+		20A1B4EB253DF8CE00E1FD44 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20A1B4EA253DF8CE00E1FD44 /* LoadingView.swift */; };
+		D059F0993B3DE5719DB51144 /* Pods_KPlay.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 124E14CA925DDB5037055BFD /* Pods_KPlay.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		124E14CA925DDB5037055BFD /* Pods_KPlay.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_KPlay.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		12D68F25D87113B5C00A477C /* Pods-KPlay.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-KPlay.release.xcconfig"; path = "Target Support Files/Pods-KPlay/Pods-KPlay.release.xcconfig"; sourceTree = "<group>"; };
 		20685E34253DDBB400D57E76 /* KPlay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KPlay.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		20685E37253DDBB400D57E76 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		20685E39253DDBB400D57E76 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -24,6 +34,14 @@
 		20685E40253DDBB600D57E76 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		20685E43253DDBB600D57E76 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		20685E45253DDBB600D57E76 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		20685E4B253DDD7A00D57E76 /* LaunchDataFetcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchDataFetcher.swift; sourceTree = "<group>"; };
+		20685E4D253DDDB600D57E76 /* Launch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Launch.swift; sourceTree = "<group>"; };
+		20685E4F253DEB9700D57E76 /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
+		20685E51253DED4E00D57E76 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		20685E53253DEFCE00D57E76 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		209A4267253E7C67004C75EB /* ListGameResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListGameResponse.swift; sourceTree = "<group>"; };
+		20A1B4EA253DF8CE00E1FD44 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		CEDE6EE8D465DC9777C04819 /* Pods-KPlay.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-KPlay.debug.xcconfig"; path = "Target Support Files/Pods-KPlay/Pods-KPlay.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -31,6 +49,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D059F0993B3DE5719DB51144 /* Pods_KPlay.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -42,6 +61,8 @@
 			children = (
 				20685E36253DDBB400D57E76 /* KPlay */,
 				20685E35253DDBB400D57E76 /* Products */,
+				5F6A0D877E0F19E17CD62060 /* Pods */,
+				B81B6FC322808CAC5AC259CF /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -63,6 +84,13 @@
 				20685E42253DDBB600D57E76 /* LaunchScreen.storyboard */,
 				20685E45253DDBB600D57E76 /* Info.plist */,
 				20685E3F253DDBB600D57E76 /* Preview Content */,
+				20685E4B253DDD7A00D57E76 /* LaunchDataFetcher.swift */,
+				20685E4D253DDDB600D57E76 /* Launch.swift */,
+				20685E4F253DEB9700D57E76 /* DetailView.swift */,
+				20685E51253DED4E00D57E76 /* ProfileView.swift */,
+				20685E53253DEFCE00D57E76 /* HomeView.swift */,
+				20A1B4EA253DF8CE00E1FD44 /* LoadingView.swift */,
+				209A4267253E7C67004C75EB /* ListGameResponse.swift */,
 			);
 			path = KPlay;
 			sourceTree = "<group>";
@@ -75,6 +103,23 @@
 			path = "Preview Content";
 			sourceTree = "<group>";
 		};
+		5F6A0D877E0F19E17CD62060 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				CEDE6EE8D465DC9777C04819 /* Pods-KPlay.debug.xcconfig */,
+				12D68F25D87113B5C00A477C /* Pods-KPlay.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		B81B6FC322808CAC5AC259CF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				124E14CA925DDB5037055BFD /* Pods_KPlay.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -82,9 +127,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 20685E48253DDBB600D57E76 /* Build configuration list for PBXNativeTarget "KPlay" */;
 			buildPhases = (
+				7219617ED40A5AB9B35E8485 /* [CP] Check Pods Manifest.lock */,
 				20685E30253DDBB400D57E76 /* Sources */,
 				20685E31253DDBB400D57E76 /* Frameworks */,
 				20685E32253DDBB400D57E76 /* Resources */,
+				93AC61573A6A2E9B43FB8A02 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -141,13 +188,62 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		7219617ED40A5AB9B35E8485 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-KPlay-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		93AC61573A6A2E9B43FB8A02 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-KPlay/Pods-KPlay-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-KPlay/Pods-KPlay-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-KPlay/Pods-KPlay-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		20685E30253DDBB400D57E76 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				20685E4C253DDD7A00D57E76 /* LaunchDataFetcher.swift in Sources */,
+				20685E50253DEB9700D57E76 /* DetailView.swift in Sources */,
 				20685E38253DDBB400D57E76 /* AppDelegate.swift in Sources */,
+				20A1B4EB253DF8CE00E1FD44 /* LoadingView.swift in Sources */,
 				20685E3A253DDBB400D57E76 /* SceneDelegate.swift in Sources */,
+				20685E4E253DDDB600D57E76 /* Launch.swift in Sources */,
+				20685E54253DEFCE00D57E76 /* HomeView.swift in Sources */,
+				20685E52253DED4E00D57E76 /* ProfileView.swift in Sources */,
+				209A4268253E7C67004C75EB /* ListGameResponse.swift in Sources */,
 				20685E3C253DDBB400D57E76 /* ContentView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -282,6 +378,7 @@
 		};
 		20685E49253DDBB600D57E76 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = CEDE6EE8D465DC9777C04819 /* Pods-KPlay.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
@@ -302,6 +399,7 @@
 		};
 		20685E4A253DDBB600D57E76 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 12D68F25D87113B5C00A477C /* Pods-KPlay.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
