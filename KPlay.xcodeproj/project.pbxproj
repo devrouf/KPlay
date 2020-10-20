@@ -79,21 +79,15 @@
 		20685E36253DDBB400D57E76 /* KPlay */ = {
 			isa = PBXGroup;
 			children = (
+				207D9F90253ECF830011F77D /* api */,
+				207D9F8F253ECF6B0011F77D /* model */,
+				207D9F91253ECFD40011F77D /* ui */,
 				20685E37253DDBB400D57E76 /* AppDelegate.swift */,
 				20685E39253DDBB400D57E76 /* SceneDelegate.swift */,
-				20685E3B253DDBB400D57E76 /* ContentView.swift */,
 				20685E3D253DDBB600D57E76 /* Assets.xcassets */,
 				20685E42253DDBB600D57E76 /* LaunchScreen.storyboard */,
 				20685E45253DDBB600D57E76 /* Info.plist */,
 				20685E3F253DDBB600D57E76 /* Preview Content */,
-				20685E4B253DDD7A00D57E76 /* ListGameClient.swift */,
-				20685E4F253DEB9700D57E76 /* DetailView.swift */,
-				20685E51253DED4E00D57E76 /* ProfileView.swift */,
-				20685E53253DEFCE00D57E76 /* HomeView.swift */,
-				20A1B4EA253DF8CE00E1FD44 /* LoadingView.swift */,
-				209A4267253E7C67004C75EB /* ListGameResponse.swift */,
-				207D9F8B253E989F0011F77D /* APIClient.swift */,
-				207D9F8D253E9BED0011F77D /* GameResponse.swift */,
 			);
 			path = KPlay;
 			sourceTree = "<group>";
@@ -104,6 +98,36 @@
 				20685E40253DDBB600D57E76 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		207D9F8F253ECF6B0011F77D /* model */ = {
+			isa = PBXGroup;
+			children = (
+				209A4267253E7C67004C75EB /* ListGameResponse.swift */,
+				207D9F8D253E9BED0011F77D /* GameResponse.swift */,
+			);
+			path = model;
+			sourceTree = "<group>";
+		};
+		207D9F90253ECF830011F77D /* api */ = {
+			isa = PBXGroup;
+			children = (
+				20685E4B253DDD7A00D57E76 /* ListGameClient.swift */,
+				207D9F8B253E989F0011F77D /* APIClient.swift */,
+			);
+			path = api;
+			sourceTree = "<group>";
+		};
+		207D9F91253ECFD40011F77D /* ui */ = {
+			isa = PBXGroup;
+			children = (
+				20685E3B253DDBB400D57E76 /* ContentView.swift */,
+				20685E4F253DEB9700D57E76 /* DetailView.swift */,
+				20685E51253DED4E00D57E76 /* ProfileView.swift */,
+				20685E53253DEFCE00D57E76 /* HomeView.swift */,
+				20A1B4EA253DF8CE00E1FD44 /* LoadingView.swift */,
+			);
+			path = ui;
 			sourceTree = "<group>";
 		};
 		5F6A0D877E0F19E17CD62060 /* Pods */ = {
@@ -390,6 +414,7 @@
 				DEVELOPMENT_TEAM = 5RM2TTG37U;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = KPlay/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -397,7 +422,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = id.rouf.KPlay;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -411,6 +436,7 @@
 				DEVELOPMENT_TEAM = 5RM2TTG37U;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = KPlay/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -418,7 +444,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = id.rouf.KPlay;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};

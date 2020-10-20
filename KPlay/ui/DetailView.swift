@@ -20,6 +20,9 @@ struct DetailView: View {
   
   var body: some View {
     VStack {
+      if fetcher.isLoading {
+        LoadingView()
+      }
       if fetcher.game != nil {
         ScrollView {
           VStack {
