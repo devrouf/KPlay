@@ -59,6 +59,7 @@ struct DetailView: View {
                   }
               )
             }
+            .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
             .padding(.horizontal)
             
             line
@@ -153,6 +154,7 @@ struct DetailView: View {
                 .foregroundColor(.secondary)
               Text(fetcher.game!.tags.map{ $0.name }.joined(separator: ", "))
             }
+            .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
             .padding()
             
             VStack(alignment: .leading) {
