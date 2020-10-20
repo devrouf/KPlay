@@ -7,6 +7,7 @@
 //
 
 import Foundation
+import CoreData
 
 // MARK: - ListGameResponse
 struct ListGameResponse: Codable {
@@ -37,6 +38,49 @@ struct Game: Codable {
 // Now conform to Identifiable
 extension Game: Identifiable {
   var id: Int { return gameId }
+}
+
+extension Game {
+  func isSaved(_ context: NSManagedObjectContext) -> Bool {
+    do {
+      let request = NSFetchRequest<GameEntity>(entityName: "GameEntity")
+      request.predicate = NSPredicate(format: "id == \(Int16(id))")
+
+      let games = try context.fetch(request)
+      return !games.isEmpty
+    } catch {}
+    return false
+  }
+  
+  func unsave(_ context: NSManagedObjectContext) {
+    do {
+      let request = NSFetchRequest<GameEntity>(entityName: "GameEntity")
+      request.predicate = NSPredicate(format: "id == \(Int16(id))")
+
+      let games = try context.fetch(request)
+      if let game = games.first {
+        context.delete(game)
+        try context.save()
+      }
+    } catch {}
+  }
+  
+  func save(_ context: NSManagedObjectContext) {
+    let newGame = GameEntity(context: context)
+    
+    newGame.id = Int16(id)
+    newGame.name = name
+    newGame.releaseDate = released
+    newGame.rating = rating
+    newGame.backgroundImage = backgroundImage
+    newGame.genres = genres.map{ $0.name }.joined(separator: ", ")
+    
+    do {
+      try context.save()
+    } catch {
+      print("Error saving managed object context: \(error)")
+    }
+  }
 }
 
 // MARK: - Genre

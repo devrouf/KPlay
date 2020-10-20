@@ -10,9 +10,11 @@ import SwiftUI
 import SDWebImageSwiftUI
 
 struct DetailView: View {
+  @Environment(\.managedObjectContext) var managedObjectContext
   @ObservedObject var fetcher = APIClient()
   var game: Game
   @State var isExpanded = false
+  @State var isSaved = false
   
   var line: some View {
     VStack { Divider() }.padding(.horizontal)
@@ -172,7 +174,23 @@ struct DetailView: View {
     }
     .onAppear {
       self.fetcher.load(id: self.game.id)
+      self.isSaved = self.game.isSaved(self.managedObjectContext)
     }
     .navigationBarTitle(self.game.name)
+    .navigationBarItems(trailing:
+      Button(action: {
+        if self.isSaved {
+          self.game.unsave(self.managedObjectContext)
+        } else {
+          self.game.save(self.managedObjectContext)
+        }
+        self.isSaved = self.game.isSaved(self.managedObjectContext)
+      }) {
+        if self.isSaved {
+          Image(systemName: "bookmark.fill")
+        } else {
+          Image(systemName: "bookmark")
+        }
+    })
   }
 }

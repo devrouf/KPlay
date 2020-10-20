@@ -8,13 +8,15 @@
 
 import SwiftUI
 import SDWebImageSwiftUI
+import CoreData
 
 struct HomeView: View {
+  @Environment(\.managedObjectContext) var managedObjectContext
   var listGame = [Game]()
   
   init(listGame: [Game]) {
     self.listGame = listGame
-    UITableView.appearance().separatorStyle = .none
+//    UITableView.appearance().separatorStyle = .none
   }
   
   var body: some View {
@@ -67,8 +69,12 @@ struct HomeView: View {
             EmptyView()
           }
           .hidden()
+          .environment(\.managedObjectContext, self.managedObjectContext)
         }
       }
+    }
+    .onAppear {
+      UITableView.appearance().separatorStyle = .none
     }
   }
 }

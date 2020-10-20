@@ -7,6 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		200C2B23253F2B1E00E45B09 /* SavedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200C2B22253F2B1E00E45B09 /* SavedView.swift */; };
+		200C2B26253F329300E45B09 /* KPlayData.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 200C2B24253F329300E45B09 /* KPlayData.xcdatamodeld */; };
+		200C2B29253F350100E45B09 /* GameEntity+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200C2B27253F350100E45B09 /* GameEntity+CoreDataClass.swift */; };
+		200C2B2A253F350100E45B09 /* GameEntity+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200C2B28253F350100E45B09 /* GameEntity+CoreDataProperties.swift */; };
+		200C2B2C253F3B1F00E45B09 /* SavedDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200C2B2B253F3B1F00E45B09 /* SavedDetailView.swift */; };
 		20685E38253DDBB400D57E76 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E37253DDBB400D57E76 /* AppDelegate.swift */; };
 		20685E3A253DDBB400D57E76 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E39253DDBB400D57E76 /* SceneDelegate.swift */; };
 		20685E3C253DDBB400D57E76 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E3B253DDBB400D57E76 /* ContentView.swift */; };
@@ -27,6 +32,11 @@
 /* Begin PBXFileReference section */
 		124E14CA925DDB5037055BFD /* Pods_KPlay.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_KPlay.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		12D68F25D87113B5C00A477C /* Pods-KPlay.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-KPlay.release.xcconfig"; path = "Target Support Files/Pods-KPlay/Pods-KPlay.release.xcconfig"; sourceTree = "<group>"; };
+		200C2B22253F2B1E00E45B09 /* SavedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedView.swift; sourceTree = "<group>"; };
+		200C2B25253F329300E45B09 /* KPlayData.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = KPlayData.xcdatamodel; sourceTree = "<group>"; };
+		200C2B27253F350100E45B09 /* GameEntity+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GameEntity+CoreDataClass.swift"; sourceTree = "<group>"; };
+		200C2B28253F350100E45B09 /* GameEntity+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GameEntity+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		200C2B2B253F3B1F00E45B09 /* SavedDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedDetailView.swift; sourceTree = "<group>"; };
 		20685E34253DDBB400D57E76 /* KPlay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KPlay.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		20685E37253DDBB400D57E76 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		20685E39253DDBB400D57E76 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -88,6 +98,7 @@
 				20685E42253DDBB600D57E76 /* LaunchScreen.storyboard */,
 				20685E45253DDBB600D57E76 /* Info.plist */,
 				20685E3F253DDBB600D57E76 /* Preview Content */,
+				200C2B24253F329300E45B09 /* KPlayData.xcdatamodeld */,
 			);
 			path = KPlay;
 			sourceTree = "<group>";
@@ -103,6 +114,8 @@
 		207D9F8F253ECF6B0011F77D /* model */ = {
 			isa = PBXGroup;
 			children = (
+				200C2B27253F350100E45B09 /* GameEntity+CoreDataClass.swift */,
+				200C2B28253F350100E45B09 /* GameEntity+CoreDataProperties.swift */,
 				209A4267253E7C67004C75EB /* ListGameResponse.swift */,
 				207D9F8D253E9BED0011F77D /* GameResponse.swift */,
 			);
@@ -126,6 +139,8 @@
 				20685E51253DED4E00D57E76 /* ProfileView.swift */,
 				20685E53253DEFCE00D57E76 /* HomeView.swift */,
 				20A1B4EA253DF8CE00E1FD44 /* LoadingView.swift */,
+				200C2B22253F2B1E00E45B09 /* SavedView.swift */,
+				200C2B2B253F3B1F00E45B09 /* SavedDetailView.swift */,
 			);
 			path = ui;
 			sourceTree = "<group>";
@@ -262,14 +277,19 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				200C2B29253F350100E45B09 /* GameEntity+CoreDataClass.swift in Sources */,
+				200C2B2C253F3B1F00E45B09 /* SavedDetailView.swift in Sources */,
 				20685E4C253DDD7A00D57E76 /* ListGameClient.swift in Sources */,
 				20685E50253DEB9700D57E76 /* DetailView.swift in Sources */,
 				20685E38253DDBB400D57E76 /* AppDelegate.swift in Sources */,
 				207D9F8C253E989F0011F77D /* APIClient.swift in Sources */,
 				20A1B4EB253DF8CE00E1FD44 /* LoadingView.swift in Sources */,
 				20685E3A253DDBB400D57E76 /* SceneDelegate.swift in Sources */,
+				200C2B2A253F350100E45B09 /* GameEntity+CoreDataProperties.swift in Sources */,
 				20685E54253DEFCE00D57E76 /* HomeView.swift in Sources */,
 				20685E52253DED4E00D57E76 /* ProfileView.swift in Sources */,
+				200C2B23253F2B1E00E45B09 /* SavedView.swift in Sources */,
+				200C2B26253F329300E45B09 /* KPlayData.xcdatamodeld in Sources */,
 				207D9F8E253E9BED0011F77D /* GameResponse.swift in Sources */,
 				209A4268253E7C67004C75EB /* ListGameResponse.swift in Sources */,
 				20685E3C253DDBB400D57E76 /* ContentView.swift in Sources */,
@@ -470,6 +490,19 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		200C2B24253F329300E45B09 /* KPlayData.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				200C2B25253F329300E45B09 /* KPlayData.xcdatamodel */,
+			);
+			currentVersion = 200C2B25253F329300E45B09 /* KPlayData.xcdatamodel */;
+			path = KPlayData.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = 20685E2C253DDBB400D57E76 /* Project object */;
 }
