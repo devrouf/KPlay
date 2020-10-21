@@ -7,5 +7,6 @@ target 'KPlay' do
 
   # Pods for KPlay
   pod 'SDWebImageSwiftUI'
+  pod 'SwiftLint'
 
 end

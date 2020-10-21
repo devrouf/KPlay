@@ -79,9 +79,9 @@
 		20685E36253DDBB400D57E76 /* KPlay */ = {
 			isa = PBXGroup;
 			children = (
-				207D9F90253ECF830011F77D /* api */,
-				207D9F8F253ECF6B0011F77D /* model */,
-				207D9F91253ECFD40011F77D /* ui */,
+				207D9F90253ECF830011F77D /* API */,
+				207D9F8F253ECF6B0011F77D /* Model */,
+				207D9F91253ECFD40011F77D /* UI */,
 				20685E37253DDBB400D57E76 /* AppDelegate.swift */,
 				20685E39253DDBB400D57E76 /* SceneDelegate.swift */,
 				20685E3D253DDBB600D57E76 /* Assets.xcassets */,
@@ -100,25 +100,25 @@
 			path = "Preview Content";
 			sourceTree = "<group>";
 		};
-		207D9F8F253ECF6B0011F77D /* model */ = {
+		207D9F8F253ECF6B0011F77D /* Model */ = {
 			isa = PBXGroup;
 			children = (
 				209A4267253E7C67004C75EB /* ListGameResponse.swift */,
 				207D9F8D253E9BED0011F77D /* GameResponse.swift */,
 			);
-			path = model;
+			path = Model;
 			sourceTree = "<group>";
 		};
-		207D9F90253ECF830011F77D /* api */ = {
+		207D9F90253ECF830011F77D /* API */ = {
 			isa = PBXGroup;
 			children = (
 				20685E4B253DDD7A00D57E76 /* ListGameClient.swift */,
 				207D9F8B253E989F0011F77D /* APIClient.swift */,
 			);
-			path = api;
+			path = API;
 			sourceTree = "<group>";
 		};
-		207D9F91253ECFD40011F77D /* ui */ = {
+		207D9F91253ECFD40011F77D /* UI */ = {
 			isa = PBXGroup;
 			children = (
 				20685E3B253DDBB400D57E76 /* ContentView.swift */,
@@ -127,7 +127,7 @@
 				20685E53253DEFCE00D57E76 /* HomeView.swift */,
 				20A1B4EA253DF8CE00E1FD44 /* LoadingView.swift */,
 			);
-			path = ui;
+			path = UI;
 			sourceTree = "<group>";
 		};
 		5F6A0D877E0F19E17CD62060 /* Pods */ = {
@@ -159,6 +159,7 @@
 				20685E31253DDBB400D57E76 /* Frameworks */,
 				20685E32253DDBB400D57E76 /* Resources */,
 				93AC61573A6A2E9B43FB8A02 /* [CP] Embed Pods Frameworks */,
+				20EE0FF1254070D100D74FD3 /* ShellScript */,
 			);
 			buildRules = (
 			);
@@ -216,6 +217,23 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
+		20EE0FF1254070D100D74FD3 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Type a script or drag a script file from your workspace to insert its path.\nif which swiftlint >/dev/null; then\n  swiftlint\nelse\n  echo \"warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint\"\nfi\n";
+		};
 		7219617ED40A5AB9B35E8485 /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;

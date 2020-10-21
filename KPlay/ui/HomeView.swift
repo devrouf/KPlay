@@ -66,7 +66,6 @@ struct HomeView: View {
           NavigationLink(destination: DetailView(game: game)) {
             EmptyView()
           }
-          .hidden()
         }
       }
     }

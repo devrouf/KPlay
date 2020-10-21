@@ -171,7 +171,7 @@ struct DetailView: View {
       }
     }
     .onAppear {
-      self.fetcher.load(id: self.game.id)
+      self.fetcher.load(gameId: self.game.id)
     }
     .navigationBarTitle(self.game.name)
   }

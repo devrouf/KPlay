@@ -10,8 +10,7 @@ import SwiftUI
 
 struct ContentView: View {
   @ObservedObject var fetcher = ListGameClient()
-  @State var presentingModal = false
-  
+  @State var presentingModal = false  
   var body: some View {
     NavigationView {
       VStack {

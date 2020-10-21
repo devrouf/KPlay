@@ -12,9 +12,8 @@ import SwiftUI
 public class APIClient: ObservableObject {
   @Published var game: GameResponse? = nil
   @Published var isLoading = true
-  
-  func load(id: Int) {
-    let url = URL(string: "https://api.rawg.io/api/games/\(id)")!
+  func load(gameId: Int) {
+    let url = URL(string: "https://api.rawg.io/api/games/\(gameId)")!
     URLSession.shared.dataTask(with: url) {(data,response,error) in
       do {
         if let d = data {
