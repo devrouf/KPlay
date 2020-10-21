@@ -24,7 +24,7 @@ struct HomeView: View {
       List(listGame) { game in
         ZStack {
           VStack {
-            WebImage(url: URL(string: game.backgroundImage))
+            WebImage(url: URL(string: game.backgroundImage ?? ""))
               .resizable()
               .placeholder {
                 ActivityIndicator(.constant(true), style: .large)
@@ -35,7 +35,7 @@ struct HomeView: View {
             
             HStack {
               VStack(alignment: .leading) {
-                Text(game.released.toDate()!.toString())
+                Text((game.released ?? "").toDate()!.toString())
                   .font(.headline)
                   .foregroundColor(.secondary)
                 Text(game.name)

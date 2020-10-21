@@ -10,34 +10,41 @@ import SwiftUI
 
 struct ContentView: View {
   @Environment(\.managedObjectContext) var managedObjectContext
-//  // 1.
-//  @FetchRequest(
-//    // 2.
-//    entity: GameEntity.entity(),
-//    // 3.
-//    sortDescriptors: [
-//      NSSortDescriptor(keyPath: \GameEntity.id, ascending: true)
-//    ]
-//    //,predicate: NSPredicate(format: "genre contains 'Action'")
-//    // 4.
-//  ) var games: FetchedResults<GameEntity>
   @ObservedObject var fetcher = ListGameClient()
   @State var presentingModal = false
-  
+  @State private var searchText = ""
+  @State private var searchQuery = ""
+  @State var isUpdateProfile = false
+
   var body: some View {
     NavigationView {
       VStack {
         TabView {
-//          SavedView().environment(\.managedObjectContext, managedObjectContext)
-//            .tabItem {
-//              Image(systemName: "bookmark.fill")
-//              Text("Saved")
-//          }
-          Group {
+          VStack {
+            SearchBar(text: $searchText) { searchQuery in
+              self.searchQuery = searchQuery
+            }
+            .padding(EdgeInsets(top: 8.0, leading: 0, bottom: 0, trailing: 0))
             if fetcher.isLoading {
+              Spacer()
               LoadingView()
+              Spacer()
             } else {
-              HomeView(listGame: fetcher.listGame).environment(\.managedObjectContext, managedObjectContext)
+              if self.searchText.isEmpty {
+                HomeView(listGame: fetcher.listGame).environment(\.managedObjectContext, managedObjectContext)
+                  .onAppear {
+                    self.searchQuery = ""
+                }
+              } else {
+                if searchQuery.isEmpty {
+                  Spacer()
+                  Text("Press return on keyboard to search")
+                  Spacer()
+                  Spacer()
+                } else {
+                  SearchView(searchText: $searchQuery)
+                }
+              }
             }
           }
             .tabItem {
@@ -67,10 +74,16 @@ struct ContentView: View {
             ProfileView()
           }
           .navigationBarTitle(Text("Profile"), displayMode: .inline)
-          .navigationBarItems(trailing:
+          .navigationBarItems(leading:
+            Button("Edit") {
+              self.isUpdateProfile = true
+          }, trailing:
             Button("Close") {
               self.presentingModal = false
           })
+          .sheet(isPresented: self.$isUpdateProfile) {
+            UpdateProfileView()
+          }
         }
       })
     }

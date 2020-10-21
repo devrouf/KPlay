@@ -20,7 +20,7 @@ struct GameResponse: Codable {
   let ratings: [Rating]
   let platforms: [PlatformElement]
   let developers, genres, tags, publishers: [Developer]
-  let esrbRating: EsrbRating
+  let esrbRating: EsrbRating?
   let descriptionRaw: String
   
   enum CodingKeys: String, CodingKey {

@@ -21,8 +21,9 @@ struct ListGameResponse: Codable {
 // MARK: - Result
 struct Game: Codable {
   let gameId: Int
-  let slug, name, released: String
-  let backgroundImage: String
+  let slug, name: String
+  let released: String?
+  let backgroundImage: String?
   let rating: Double
   let genres: [Genre]
   
@@ -44,7 +45,7 @@ extension Game {
   func isSaved(_ context: NSManagedObjectContext) -> Bool {
     do {
       let request = NSFetchRequest<GameEntity>(entityName: "GameEntity")
-      request.predicate = NSPredicate(format: "id == \(Int16(id))")
+      request.predicate = NSPredicate(format: "id == \(Int32(id))")
 
       let games = try context.fetch(request)
       return !games.isEmpty
@@ -55,7 +56,7 @@ extension Game {
   func unsave(_ context: NSManagedObjectContext) {
     do {
       let request = NSFetchRequest<GameEntity>(entityName: "GameEntity")
-      request.predicate = NSPredicate(format: "id == \(Int16(id))")
+      request.predicate = NSPredicate(format: "id == \(Int32(id))")
 
       let games = try context.fetch(request)
       if let game = games.first {
@@ -68,7 +69,7 @@ extension Game {
   func save(_ context: NSManagedObjectContext) {
     let newGame = GameEntity(context: context)
     
-    newGame.id = Int16(id)
+    newGame.id = Int32(id)
     newGame.name = name
     newGame.releaseDate = released
     newGame.rating = rating

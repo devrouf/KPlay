@@ -145,7 +145,7 @@ struct DetailView: View {
                 Text("Developers")
                   .font(.headline)
                   .foregroundColor(.secondary)
-                Text(fetcher.game!.esrbRating.name)
+                Text(fetcher.game!.esrbRating?.name ?? "")
               }
               .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
             }

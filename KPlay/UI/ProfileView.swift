@@ -9,6 +9,8 @@
 import SwiftUI
 
 struct ProfileView: View {
+  @ObservedObject var profileData = ProfileData()
+
   var body: some View {
     VStack {
       VStack {
@@ -16,15 +18,15 @@ struct ProfileView: View {
           .resizable()
           .frame(width: 200.0, height: 200.0)
           .clipShape(Circle())
-        Text("Abdurrouf")
+        Text(profileData.name)
           .font(.title)
       }
       Spacer()
         .frame(height: 16)
-      ProfileItemView(title: "Email", subtitle: "roufroufrouf@gmail.com")
+      ProfileItemView(title: "Email", subtitle: profileData.email)
       Spacer()
         .frame(height: 10)
-      ProfileItemView(title: "No Telp", subtitle: "0857 9022 3388")
+      ProfileItemView(title: "No Telp", subtitle: profileData.phone)
       Spacer()
         .frame(height: 24)
       VStack {
@@ -32,7 +34,9 @@ struct ProfileView: View {
           .foregroundColor(Color.gray)
           .font(.headline)
         List {
-          ProfileHistoryView(title: "Submission 1", date: "20-10-2020")
+          ProfileHistoryView(title: "Submission 1", date: "20 Okt 2020")
+          ProfileHistoryView(title: "Resubmit 1", date: "21 Okt 2020")
+          ProfileHistoryView(title: "Submission 2", date: "22 Okt 2020")
         }
       }
     }
