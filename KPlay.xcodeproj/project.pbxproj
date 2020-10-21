@@ -94,9 +94,9 @@
 			isa = PBXGroup;
 			children = (
 				209A3ACA25408049003F0F26 /* Utils */,
-				207D9F90253ECF830011F77D /* api */,
-				207D9F8F253ECF6B0011F77D /* model */,
-				207D9F91253ECFD40011F77D /* ui */,
+				207D9F90253ECF830011F77D /* API */,
+				207D9F8F253ECF6B0011F77D /* Model */,
+				207D9F91253ECFD40011F77D /* UI */,
 				20685E37253DDBB400D57E76 /* AppDelegate.swift */,
 				20685E39253DDBB400D57E76 /* SceneDelegate.swift */,
 				20685E3D253DDBB600D57E76 /* Assets.xcassets */,
@@ -116,7 +116,7 @@
 			path = "Preview Content";
 			sourceTree = "<group>";
 		};
-		207D9F8F253ECF6B0011F77D /* model */ = {
+		207D9F8F253ECF6B0011F77D /* Model */ = {
 			isa = PBXGroup;
 			children = (
 				200C2B27253F350100E45B09 /* GameEntity+CoreDataClass.swift */,
@@ -124,19 +124,19 @@
 				209A4267253E7C67004C75EB /* ListGameResponse.swift */,
 				207D9F8D253E9BED0011F77D /* GameResponse.swift */,
 			);
-			path = model;
+			path = Model;
 			sourceTree = "<group>";
 		};
-		207D9F90253ECF830011F77D /* api */ = {
+		207D9F90253ECF830011F77D /* API */ = {
 			isa = PBXGroup;
 			children = (
 				20685E4B253DDD7A00D57E76 /* ListGameClient.swift */,
 				207D9F8B253E989F0011F77D /* APIClient.swift */,
 			);
-			path = api;
+			path = API;
 			sourceTree = "<group>";
 		};
-		207D9F91253ECFD40011F77D /* ui */ = {
+		207D9F91253ECFD40011F77D /* UI */ = {
 			isa = PBXGroup;
 			children = (
 				20685E3B253DDBB400D57E76 /* ContentView.swift */,
@@ -147,7 +147,7 @@
 				200C2B22253F2B1E00E45B09 /* SavedView.swift */,
 				200C2B2B253F3B1F00E45B09 /* SavedDetailView.swift */,
 			);
-			path = ui;
+			path = UI;
 			sourceTree = "<group>";
 		};
 		209A3ACA25408049003F0F26 /* Utils */ = {
