@@ -68,7 +68,6 @@ struct HomeView: View {
           NavigationLink(destination: DetailView(game: game)) {
             EmptyView()
           }
-          .hidden()
           .environment(\.managedObjectContext, self.managedObjectContext)
         }
       }
@@ -76,28 +75,5 @@ struct HomeView: View {
     .onAppear {
       UITableView.appearance().separatorStyle = .none
     }
-  }
-}
-
-extension String {
-  
-  func toDate(withFormat format: String = "yyyy-MM-dd")-> Date?{
-    let dateFormatter = DateFormatter()
-    dateFormatter.dateFormat = format
-    let date = dateFormatter.date(from: self)
-    
-    return date
-    
-  }
-}
-
-extension Date {
-  
-  func toString(withFormat format: String = "dd MMM yyyy") -> String {
-    let dateFormatter = DateFormatter()
-    dateFormatter.dateFormat = format
-    let str = dateFormatter.string(from: self)
-    
-    return str
   }
 }

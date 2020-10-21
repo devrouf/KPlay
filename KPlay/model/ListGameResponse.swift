@@ -115,14 +115,7 @@ struct PlatformPlatform: Codable {
 // MARK: - Rating
 struct Rating: Codable {
   let id: Int
-  let title: Title
+  let title: String
   let count: Int
   let percent: Double
-}
-
-enum Title: String, Codable {
-  case exceptional = "exceptional"
-  case meh = "meh"
-  case recommended = "recommended"
-  case skip = "skip"
 }

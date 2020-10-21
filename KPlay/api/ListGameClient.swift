@@ -19,10 +19,10 @@ public class ListGameClient: ObservableObject {
   
   func load() {
     let url = URL(string: "https://api.rawg.io/api/games?page_size=20")!
-    URLSession.shared.dataTask(with: url) {(data,response,error) in
+    URLSession.shared.dataTask(with: url) {(dataResponse, _, _) in
       do {
-        if let d = data {
-          let response = try JSONDecoder().decode(ListGameResponse.self, from: d)
+        if let jsonData = dataResponse {
+          let response = try JSONDecoder().decode(ListGameResponse.self, from: jsonData)
           DispatchQueue.main.async {
             self.isLoading = false
             self.listGame = response.results

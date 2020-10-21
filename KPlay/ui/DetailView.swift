@@ -15,6 +15,7 @@ struct DetailView: View {
   var game: Game
   @State var isExpanded = false
   @State var isSaved = false
+  @State private var showingAlert = false
   
   var line: some View {
     VStack { Divider() }.padding(.horizontal)
@@ -68,7 +69,7 @@ struct DetailView: View {
             
             HStack(alignment: .bottom) {
               VStack(alignment: .center) {
-                Text("\(fetcher.game!.ratings.sorted{ $0.percent > $1.percent }.first!.title.rawValue)")
+                Text("\(fetcher.game!.ratings.sorted{ $0.percent > $1.percent }.first!.title)")
                   .font(.system(size: 20))
                 Text("\(fetcher.game!.ratings.sorted{ $0.percent > $1.percent }.first!.count) ratings")
                   .font(.headline)
@@ -183,6 +184,7 @@ struct DetailView: View {
           self.game.unsave(self.managedObjectContext)
         } else {
           self.game.save(self.managedObjectContext)
+          self.showingAlert = true
         }
         self.isSaved = self.game.isSaved(self.managedObjectContext)
       }) {
@@ -192,5 +194,8 @@ struct DetailView: View {
           Image(systemName: "bookmark")
         }
     })
+    .alert(isPresented: $showingAlert) {
+      Alert(title: Text("Success Saved"), message: Text("Check \(game.name) at tab saved."), dismissButton: .default(Text("Got it!")))
+    }
   }
 }
