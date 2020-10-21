@@ -15,6 +15,7 @@
 		20125E9F254091BF006BBCA1 /* SearchBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20125E9E254091BF006BBCA1 /* SearchBarView.swift */; };
 		20125EA1254093CB006BBCA1 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20125EA0254093CB006BBCA1 /* SearchView.swift */; };
 		20125EA32540B104006BBCA1 /* UpdateProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20125EA22540B104006BBCA1 /* UpdateProfileView.swift */; };
+		20125EA52540C220006BBCA1 /* SearchClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20125EA42540C220006BBCA1 /* SearchClient.swift */; };
 		20685E38253DDBB400D57E76 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E37253DDBB400D57E76 /* AppDelegate.swift */; };
 		20685E3A253DDBB400D57E76 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E39253DDBB400D57E76 /* SceneDelegate.swift */; };
 		20685E3C253DDBB400D57E76 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20685E3B253DDBB400D57E76 /* ContentView.swift */; };
@@ -45,6 +46,7 @@
 		20125E9E254091BF006BBCA1 /* SearchBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchBarView.swift; sourceTree = "<group>"; };
 		20125EA0254093CB006BBCA1 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
 		20125EA22540B104006BBCA1 /* UpdateProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateProfileView.swift; sourceTree = "<group>"; };
+		20125EA42540C220006BBCA1 /* SearchClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchClient.swift; sourceTree = "<group>"; };
 		20685E34253DDBB400D57E76 /* KPlay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KPlay.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		20685E37253DDBB400D57E76 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		20685E39253DDBB400D57E76 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -138,6 +140,7 @@
 			children = (
 				20685E4B253DDD7A00D57E76 /* ListGameClient.swift */,
 				207D9F8B253E989F0011F77D /* APIClient.swift */,
+				20125EA42540C220006BBCA1 /* SearchClient.swift */,
 			);
 			path = API;
 			sourceTree = "<group>";
@@ -304,6 +307,7 @@
 				200C2B29253F350100E45B09 /* GameEntity+CoreDataClass.swift in Sources */,
 				200C2B2C253F3B1F00E45B09 /* SavedDetailView.swift in Sources */,
 				20685E4C253DDD7A00D57E76 /* ListGameClient.swift in Sources */,
+				20125EA52540C220006BBCA1 /* SearchClient.swift in Sources */,
 				209A3ACE254081CB003F0F26 /* ExtDate.swift in Sources */,
 				20125EA32540B104006BBCA1 /* UpdateProfileView.swift in Sources */,
 				20685E50253DEB9700D57E76 /* DetailView.swift in Sources */,

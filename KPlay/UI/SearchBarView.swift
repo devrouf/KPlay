@@ -10,7 +10,6 @@ import SwiftUI
 
 struct SearchBar: View {
   @Binding var text: String
-//  @State private var text: String = ""
   @State private var isEditing = false
   let callCommit: (String) -> Void
   

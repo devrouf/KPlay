@@ -10,18 +10,12 @@ import SwiftUI
 import SDWebImageSwiftUI
 
 struct SavedView: View {
-//  var games = [GameEntity]()
   @Environment(\.managedObjectContext) var managedObjectContext
-  // 1.
   @FetchRequest(
-    // 2.
     entity: GameEntity.entity(),
-    // 3.
     sortDescriptors: [
       NSSortDescriptor(keyPath: \GameEntity.name, ascending: true)
     ]
-    //,predicate: NSPredicate(format: "genre contains 'Action'")
-    // 4.
   ) var games: FetchedResults<GameEntity>
 
   var body: some View {
@@ -78,12 +72,6 @@ struct SavedView: View {
             }
             .environment(\.managedObjectContext, self.managedObjectContext)
           }
-//          NavigationLink(destination: SavedDetailView(title: g.name!, game: g) { trash in
-//            self.delete(trash)
-//          }) {
-//            Text(g.name!)
-//              .font(.title)
-//          }
         }
         .onDelete(perform: deleteGame)
       }

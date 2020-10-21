@@ -64,26 +64,6 @@ struct SavedDetailView: View {
           }
           .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
           .padding()
-          //
-          //        HStack(alignment: .top) {
-          //          VStack(alignment: .leading) {
-          //            Text("Release date")
-          //              .font(.headline)
-          //              .foregroundColor(.secondary)
-          //            Text(game.releaseDate!.toDate()!.toString())
-          //              .font(.title)
-          //          }
-          //          .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
-          //          VStack(alignment: .leading) {
-          //            Text("Rating")
-          //              .font(.headline)
-          //              .foregroundColor(.secondary)
-          //            Text(String(game.rating))
-          //              .font(.title)
-          //          }
-          //          .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
-          //        }
-          //        .padding()
         }
       }
     }
@@ -91,11 +71,9 @@ struct SavedDetailView: View {
     .navigationBarItems(trailing: Button(action: {
       self.showingAlert = true
     }) {
-//      Text("Delete")
       Image(systemName: "bookmark.fill")
     }
     .alert(isPresented: $showingAlert) {
-      //        Alert(title: Text("Important message"), message: Text("Wear sunscreen"), dismissButton: .default(Text("Got it!")))
       Alert(title: Text("Are you sure you want to delete this?"), message: Text("There is no undo"), primaryButton: .destructive(Text("Delete")) {
         print("Deleting...")
         self.presentationMode.wrappedValue.dismiss()

@@ -16,7 +16,6 @@ struct SearchView: View {
   
   var body: some View {
     VStack {
-      //      List(fetcher.listSearch) { search in
       if fetcher.isLoading {
         Spacer()
         LoadingView()

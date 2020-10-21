@@ -16,7 +16,6 @@ struct HomeView: View {
   
   init(listGame: [Game]) {
     self.listGame = listGame
-//    UITableView.appearance().separatorStyle = .none
   }
   
   var body: some View {
